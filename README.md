@@ -180,17 +180,6 @@ pip install -r requirements.txt
 pytest -v
 ```
 
-## Screenshots
-
-> Add screenshots here after running the app locally.
-
-Suggested captures for your README and CV:
-
-1. **Overview page** — Summary cards + top priority issues list
-2. **Issues table** — Full table with filters applied (e.g. production + open)
-3. **Issue detail page** — Priority score, explanation, and status update
-4. **API docs** — FastAPI Swagger UI at `/docs`
-
 ## Future Improvements
 
 - User authentication and role-based access
@@ -200,13 +189,6 @@ Suggested captures for your README and CV:
 - Historical trend charts and SLA tracking
 - Database migrations with Alembic
 - End-to-end tests with Playwright
-
-## CV-Ready Project Description
-
-**Service Operations Dashboard** | Personal Project  
-React · TypeScript · Python · FastAPI · PostgreSQL · Docker
-
-Built a full-stack internal operations dashboard for tracking service issues, prioritizing incidents, and updating issue status. Developed a FastAPI backend with PostgreSQL models, filtering and sorting APIs, deterministic priority scoring, and status workflows, plus a React TypeScript dashboard for operational summaries, issue triage, and detailed issue views. Added Docker Compose, seed data, automation scripts, and backend API tests to create a production-style local development workflow.
 
 ## License
 
